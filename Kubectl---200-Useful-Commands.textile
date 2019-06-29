@@ -1,9 +1,9 @@
-**Appy : **
+Appy : 
 kubectl apply -f calico.yaml
 kubectl apply -f rbac-kdd.yaml
 kubectl apply -f rolebindprod.yaml
 kubectl apply -n sock-shop -f complete-demo.yaml
-**Cluster :**
+Cluster:
 kubectl cluster-info
 kubectl cluster-info dump
 kubectl config get-contexts
@@ -216,4 +216,3 @@ kubectl label node lfs458-worker system=secondOne
 kubectl patch pv pvvol-1 -p {"spec":{"persistentVolumeReclaimPolicy":"Delete"}}
 kubectl run -i -t busybox --image=busybox --restart=Never
 kubectl run -i --tty ubuntu --image=ubuntu:16.04 --restart=Never bash -il
-
