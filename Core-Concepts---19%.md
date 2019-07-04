@@ -322,7 +322,7 @@ kubectl run nginx --restart=Never --image=nginx --env=var1=val1 -it --rm -- env
 ```
 
 
-![](https://gaforgithub.azurewebsites.net/api?repo=CKAD-exercises/multi_container&empty)
+
 # Multi-container Pods (10%)
 
 ### Create a Pod with two containers, both with image busybox and command "echo hello; sleep 3600". Connect to the second container and run 'ls'
