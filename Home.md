@@ -12,13 +12,22 @@ Welcome to the k8sNotes wiki!
 * Storage 12%
 * Troubleshooting 10%
 
+### ****https://github.com/dgkanatsios/CKAD-exercises  has more excercises !****
+***
+
+References
+* here from twajr
+* here from Blockchain0
+* here from abdennour
+* here from Anh Dang
+
 
 Create a pod that meets the 
 
 Create secret, and create 2 pods 1 pod mount into a file, one with environment variables
 Https://kubernetes.io/docs/concepts/configuration/secret/ From the beginning of the creation of a Secret Manually to the back, the question only needs to create a password field, the path of the mount is slightly changed, the other is the same as the inside of this page
 
-Direct kubectl scale command
+Direct kubectl scale commandhttps://github.com/dgkanatsios/CKAD-exercises
 Create a deployment as required, then change the image, then roll back and get the final deployment spec out
 Https://kubernetes.io/docs/concepts/workloads/controllers/deployment
 
