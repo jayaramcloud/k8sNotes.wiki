@@ -21,6 +21,13 @@ References
 * here from abdennour
 * here from Anh Dang
 
+* https://docs.google.com/document/d/1AMVwvVabPoYt-o1k8Uo7UlmlfsjQKVHDhDyKP3QqbOM/edit
+* https://github.com/lucassha/CKAD-resources
+* https://github.com/stretchcloud/cka-lab-practice
+* http://kubernetesbyexample.com/
+* https://github.com/mrbobbytables/k8s-intro-tutorials/tree/master/core
+* https://github.com/ramitsurana/awesome-kubernetes
+https://github.com/walidshaari/Kubernetes-Certified-Administrator
 
 Create a pod that meets the 
 
