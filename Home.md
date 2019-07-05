@@ -14,12 +14,13 @@ Welcome to the k8sNotes wiki!
 
 ### ****https://github.com/dgkanatsios/CKAD-exercises  has more excercises !****
 ***
-
 References
-* here from twajr
-* here from Blockchain0
-* here from abdennour
-* here from Anh Dang
+* https://github.com/twajr/ckad-prep-notes from twajr
+* https://www.reddit.com/r/kubernetes/comments/9uydc1/passed_the_ckad_special_thanks_to_the_linux/ from Blockchain0
+* https://medium.com/devopslinks/my-story-towards-cka-ckad-and-some-tips-daf495e711a9 abdennour
+* https://medium.com/chotot-techblog/tips-tricks-to-pass-certified-kubernetes-application-developer-ckad-exam-67c9e1b32e6e Anh Dang
+
+***
 
 * https://www.udemy.com/certified-kubernetes-administrator-with-practice-tests
 * https://docs.google.com/document/d/1AMVwvVabPoYt-o1k8Uo7UlmlfsjQKVHDhDyKP3QqbOM/edit
@@ -32,6 +33,11 @@ References
 * https://github.com/walidshaari/Kubernetes-Certified-Administrator
 * http://www.kubernet.io/index.html CKA study guide
 * http://ljchen.net/2018/11/07/CKA%E8%80%83%E8%AF%95%E7%9F%A5%E8%AF%86%E6%80%BB%E7%BB%93/
+* https://blog.fanfengqiang.com/2019/03/11/kubernetes-TLS-Bootstrapping%E9%85%8D%E7%BD%AE/
+* https://blog.sctux.com/2018/12/30/kubernetes-bootstrapping/
+* https://jimmysong.io/kubernetes-handbook/
+
+
 Create a pod that meets the 
 
 Create secret, and create 2 pods 1 pod mount into a file, one with environment variables
