@@ -25,11 +25,17 @@ kubectl create -h gives you examples of various usages of the command.
 * * k run j1 --image=nginx --restart=OnFailure --dry-run -o yaml > j1.yaml
 * * k run cj1 --image=nginx --restart=OnFailure --schedule="*/1 * * * * " --dry-run -o yaml > cj1.yaml
 
+* $ kubectl run nginx --image=nginx --restart=Never   (pod)
+* $ kubectl run nginx --image=nginx   (deployment)
+* $ kubectl run busybox --image=busybox --restart=OnFailure   (job)
+* $ kubectl run busybox --image=busybox --schedule="* * * * *"  --restart=OnFailure (cronJob)
+
 https://medium.com/faun/how-to-pass-certified-kubernetes-administrator-cka-exam-on-first-attempt-36c0ceb4c9e
 * kubectl run nginx image=nginx --port=80 --record
 * kubectl rollout history deployment nginx 
 * kubectl rollout status deployment nginx
 * kubectl rollout undo deployment nginx  --to-revision=2
+
 
 * * kubectl run nginx image=nginx  --port=80  --record
 * * kubectl set image deployment nginx nginx=nginx:1.2
