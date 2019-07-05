@@ -21,14 +21,17 @@ References
 * here from abdennour
 * here from Anh Dang
 
+* https://www.udemy.com/certified-kubernetes-administrator-with-practice-tests
 * https://docs.google.com/document/d/1AMVwvVabPoYt-o1k8Uo7UlmlfsjQKVHDhDyKP3QqbOM/edit
 * https://github.com/lucassha/CKAD-resources
 * https://github.com/stretchcloud/cka-lab-practice
+* https://github.com/tnkumar/CKA
 * http://kubernetesbyexample.com/
 * https://github.com/mrbobbytables/k8s-intro-tutorials/tree/master/core
 * https://github.com/ramitsurana/awesome-kubernetes
-https://github.com/walidshaari/Kubernetes-Certified-Administrator
-
+* https://github.com/walidshaari/Kubernetes-Certified-Administrator
+* http://www.kubernet.io/index.html CKA study guide
+* http://ljchen.net/2018/11/07/CKA%E8%80%83%E8%AF%95%E7%9F%A5%E8%AF%86%E6%80%BB%E7%BB%93/
 Create a pod that meets the 
 
 Create secret, and create 2 pods 1 pod mount into a file, one with environment variables
