@@ -1,3 +1,5 @@
+Install k8s on 2 nodes : 
+
 # PER POD
 limits: requests: &  memory:
   
