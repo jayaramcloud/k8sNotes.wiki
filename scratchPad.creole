@@ -169,3 +169,50 @@ My Exam Prep:
 * Backup an etcd cluster
 * List the members of an etcd cluster
 * Find the health of etcd
+
+
+----
+
+* https://medium.com/@reuvenharrison/an-introduction-to-kubernetes-network-policies-for-security-people-ba92dd4c809d
+* he Network Policy Spec
+* A network policy specification consists of four elements:
+* podSelector: the pods that will be subject to this policy (the policy target) - mandatory
+* policyTypes: specifies which types of policies are included in this policy, ingress and/or egress - this is optional but I recommend to always specify it explicitly.
+* ingress: allowed inbound traffic to the target pods - optional
+* egress: allowed outbound traffic from the target pods - optional
+* This example, adapted (I changed “role” to “app”) from the Kubernetes web site, specifies all four elements:
+
+* {{{apiVersion: networking.k8s.io/v1}}}
+* {{{kind: NetworkPolicy}}}
+* {{{metadata:}}}
+* {{{  name: test-network-policy}}}
+* {{{  namespace: default}}}
+* {{{spec:}}}
+* {{{  podSelector:}}}
+* {{{    matchLabels:}}}
+* {{{      app: db}}}
+* {{{  policyTypes:}}}
+* {{{  - Ingress}}}
+* {{{  - Egress}}}
+* {{{  ingress:}}}
+* {{{  - from:}}}
+* {{{    - ipBlock:}}}
+* {{{        cidr: 172.17.0.0/16}}}
+* {{{        except:}}}
+* {{{        - 172.17.1.0/24}}}
+* {{{    - namespaceSelector:}}}
+* {{{        matchLabels:}}}
+* {{{          project: myproject}}}
+* {{{    - podSelector:}}}
+* {{{        matchLabels:}}}
+* {{{          role: frontend}}}
+* {{{    ports:}}}
+* {{{    - protocol: TCP}}}
+* {{{      port: 6379}}}
+* {{{  egress:}}}
+* {{{  - to:}}}
+* {{{    - ipBlock:}}}
+* {{{        cidr: 10.0.0.0/24}}}
+* {{{    ports:}}}
+* {{{    - protocol: TCP}}}
+* {{{      port: 5978}}}
