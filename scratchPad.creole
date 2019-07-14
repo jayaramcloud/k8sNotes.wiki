@@ -9,8 +9,9 @@ https://medium.com/faun/how-to-pass-certified-kubernetes-administrator-cka-exam-
 * kubectl autoscale deployment nginx  --cpu-percent=50  -- min=1  -- max 2
 * kubectl run nginx3  --image=nginx  --requests=cpu=200m  --limits=cpu=300m  --requests=memory=1Gi  --limits=memory=2Gi
 * kubectl run hello  --schedule=”*/1 * * * *”  --restart=OnFailure  -- image=busybox  -- /bin/sh -c “date; echo Hello from the kubernetes cluster”
-* kubectl port-forward redis-master-765d459796–258hz 6379:6379 
-* kubectl get pods redis-master-765d459796–258hz -o yaml
+* kubectl port-forward redis-master-765d45–258hz 8080:6379 
+*    curl 127.0.0.1:8080
+* kubectl get pods redis-master-79796–258hz -o yaml
 * kubectl create secret docker-registry  --dry-run=true registryhttps  --docker-server=https://example.com:5000  --docker-username=username  --docker-password=password --docker-email=docker@docker.com -o yaml
 * kubectl create secret generic db-user-pass  --from-file=./username.txt  --from-file=./password.txt (echo -n ‘username’ > ./username.txt, echo -n ‘password’ > ./pass)
 * kubectl get secrets -o yaml
@@ -22,7 +23,8 @@ https://medium.com/faun/how-to-pass-certified-kubernetes-administrator-cka-exam-
 * Kubectl rollout resume deploy/nginx
 * kubectl -n kube-system describe secret $(kubectl -n kube-system get secret | grep username | awk ‘{print }’)
 * kubectl run demo-1 --image=busybox:latest --env="env1=wise2c" --port=80 --hostport=30098 --restart='Always' --image-pull-policy='Always' --limits="cpu=200m,memory=512Mi" --replicas=2 -- sleep 60
-
+* kubectl expose deploy nginx2 --name=nginx --port=80 --target-port=80 --protocol=TCP --type=ClusterIP or NodePort
+* 
 
 ----
 * 1) Initially lets start by creating a directory users, "mkdir -p  ~/.kube/users", now generate a private key for each users and store them in a directory that was just created (~/.kube/users), using these private keys generate csr (the csr cert contains user names and groups),for ex user is "prudhvi", now this user will be added to the cluster by the following steps.
