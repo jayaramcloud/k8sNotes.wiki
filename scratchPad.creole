@@ -21,6 +21,7 @@ https://medium.com/faun/how-to-pass-certified-kubernetes-administrator-cka-exam-
 * kubectl top pod -l name=myLabel 
 * Kubectl rollout resume deploy/nginx
 * kubectl -n kube-system describe secret $(kubectl -n kube-system get secret | grep username | awk ‘{print }’)
+* kubectl run demo-1 --image=busybox:latest --env="env1=wise2c" --port=80 --hostport=30098 --restart='Always' --image-pull-policy='Always' --limits="cpu=200m,memory=512Mi" --replicas=2 -- sleep 60
 
 
 ----
@@ -239,4 +240,24 @@ My Exam Prep:
 *             command: ["/usr/sbin/nginx","-s","quit"]
 
 ----
+*  List pods Sorted by Restart Count
+* $ kubectl get pods --sort-by='.status.containerStatuses[0].restartCount'
 
+* # Get the version label of all pods with label app=cassandra
+* $ kubectl get pods --selector=app=cassandra rc -o \
+*     jsonpath='{.items[*].metadata.labels.version}'
+
+* # Get ExternalIPs of all nodes
+* $ kubectl get nodes -o jsonpath='{.items[*].status.addresses[?(@.type=="ExternalIP")].address}'
+
+* # List Names of Pods that belong to Particular RC
+* # "jq" command useful for transformations that are too complex for jsonpath, it can be found at https://stedolan.github.io/jq/
+* $ sel=${$(kubectl get rc my-rc --output=json | jq -j '.spec.selector | to_entries | .[] | "\(.key)=\(.value),"')%?}
+* $ echo $(kubectl get pods --selector=$sel --output=jsonpath={.items..metadata.name})
+
+* # Check which nodes are ready
+* $ JSONPATH='{range .items[*]}{@.metadata.name}:{range @.status.conditions[*]}{@.type}={@.status};{end}{end}' \
+*     && kubectl get nodes -o jsonpath="$JSONPATH" | grep "Ready=True"
+
+* # List all Secrets currently in use by a pod
+* $ kubectl get pods -o json | jq '.items[].spec.containers[].env[]?.valueFrom.secretKeyRef.name' | grep -v null | sort | uniq
